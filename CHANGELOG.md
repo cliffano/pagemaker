@@ -6,6 +6,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+### Changed
+- Upgrade Bob to 5.5.1
+
 ## 1.6.0 - 2026-11-23
 ### Added
 - Add CodeQL code scanning workflow and Code Scanning Status badge
@@ -15,7 +18,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Upgrade cliffano/studio to 4.0.0
 - Restrict GitHub Actions workflows token permissions to contents read
 - Switch release workflows runner to ubuntu-slim
-- Upgrade Bob to 5.5.1
 
 ## 1.5.0 - 2026-09-14
 ### Added
